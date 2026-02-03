@@ -1,0 +1,37 @@
+@startuml
+class User {
+  -userId
+  -name
+  -email
+  -password
+  +login()
+  +register()
+}
+
+class Restaurant {
+  -restaurantId
+  -name
+  -location
+  +updateMenu()
+}
+
+class MenuItem {
+  -itemId
+  -name
+  -price
+  +updatePrice()
+}
+
+class Order {
+  -orderId
+  -orderStatus
+  -totalAmount
+  +placeOrder()
+  +trackOrder()
+}
+
+User --> Order
+Restaurant --> MenuItem
+Order --> MenuItem
+
+@enduml

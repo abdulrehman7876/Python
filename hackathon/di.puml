@@ -1,0 +1,19 @@
+@startuml
+actor Customer
+actor Restaurant
+actor Admin
+
+Customer --> (Register)
+Customer --> (Login)
+Customer --> (Browse Menu)
+Customer --> (Place Order)
+Customer --> (Track Order)
+
+Restaurant --> (Update Menu)
+Restaurant --> (Confirm Order)
+
+Admin --> (Manage Restaurants)
+
+(Browse Menu) --> (View Restaurant)
+
+@enduml

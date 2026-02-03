@@ -1,0 +1,23 @@
+@startuml
+start
+
+:Open App;
+:Login/Register?;
+
+if (Logged in?) then (Yes)
+  :Browse Restaurants;
+  :Select Food Items;
+  :Add to Cart;
+  :Proceed to Checkout;
+  if (Payment Successful?) then (Yes)
+     :Generate Order;
+     :Show Order Confirmation;
+  else (No)
+     :Show Payment Error;
+  endif
+else (No)
+  :Prompt Login Screen;
+endif
+
+stop
+@enduml
